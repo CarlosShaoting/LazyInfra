@@ -729,7 +729,8 @@ PLATES.install(DIST)
 (DIST / "frontispiece.webp").write_bytes((ROOT / "figures" / "frontispiece.webp").read_bytes())
 for figure in (ROOT / "figures").glob("*.svg"):
     (DIST / figure.name).write_bytes(figure.read_bytes())
-for artifact in ["cpu_examples.py", "parallel_example.py", "tiny_decoder.py", "route_example.py", "bucket_readiness.py", "ddp_unused_cpu.py", "mechanism_probes.py", "fused_shard_probe.py", "rollout_receipts.py", "rank_budget.csv", "magi-fa4-replay.csv", "rl-smoke-scores.csv"]:
+for artifact in ["cpu_examples.py", "parallel_example.py", "tiny_decoder.py", "route_example.py", "bucket_readiness.py", "ddp_unused_cpu.py", "mechanism_probes.py", "fused_shard_probe.py", "rollout_receipts.py", "rank_budget.csv", "magi-fa4-replay.csv", "rl-smoke-scores.csv",
+                 "paired_throughput.py", "paired_windows.csv"]:
     (DIST / artifact).write_bytes((ROOT / "labs" / artifact).read_bytes())
 (DIST / "index.html").write_text((ROOT / "cover.html").read_text())
 (DIST / "contents.html").write_text(home())
